@@ -15,7 +15,7 @@ No he abierto el proyecto en Unity ni lo he ejecutado desde aquí: solo he revis
 
 ## Autoría
 
-El mismo juego existe como trabajo en grupo en [MG_UnityProyect](https://github.com/IkerAbad/MG_UnityProyect), con commits de otras dos cuentas, y casi todos los ficheros coinciden con este repositorio. No puedo asegurar qué partes escribí yo.
+El mismo juego se desarrolló también como trabajo en grupo, con commits de otras dos cuentas, y casi todos los ficheros coinciden con los de este repositorio. No puedo asegurar qué partes escribí yo.
 
 ## Cómo abrirlo
 
@@ -44,7 +44,7 @@ I have not opened the project in Unity or run it from here: I only reviewed the 
 
 ## Authorship
 
-The same game exists as a group project in [MG_UnityProyect](https://github.com/IkerAbad/MG_UnityProyect), with commits from two other accounts, and almost all files match this repository. I cannot say which parts I wrote.
+The same game was also developed as a group project, with commits from two other accounts, and almost all files match this repository. I cannot say which parts I wrote.
 
 ## Opening it
 
